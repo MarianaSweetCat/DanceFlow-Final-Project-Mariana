@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="DanceFlow.Api/DanceFlow.Api.csproj" Id="f6355b23-46dc-4797-ac55-62b5374adc82" />
+  <Project Path="DanceFlow.Business/DanceFlow.Business.csproj" />
+  <Project Path="DanceFlow.Data/DanceFlow.Data.csproj" />
+  <Project Path="DanceFlow.Entities/DanceFlow.Entities.csproj" />
+  <Project Path="DanceFlow.WinForms/DanceFlow.WinForms.csproj" Id="a01098ab-4fb3-437d-a139-5efdfb626de2" />
+</Solution>
